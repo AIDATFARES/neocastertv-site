@@ -1,0 +1,62 @@
+/* NeocasterTV design tokens: dark pine-green canvas, solid coral primary, sand accent, 6-10px corners, no gradients or glows */
+:root {
+  --bg: #0d251e;
+  --bg-2: #123128;
+  --bg-3: #1a3f34;
+  --panel: #15352b;
+  --panel-2: #112d24;
+  --field: #0a1d17;
+  --surface: #15352b;
+  --surface-2: #1c4033;
+  --border: rgba(214, 240, 228, 0.15);
+  --border-strong: rgba(214, 240, 228, 0.3);
+
+  --text: #eef6f1;
+  --text-2: #d3e4db;
+  --muted: #a5beb2;
+  --link: #ffb4a3;
+
+  --c1: #ff7b61;
+  --c1-deep: #ff9680;
+  --c2: #f1d49b;
+  --c2-ink: #f1d49b;
+  --c3: #9fdcc4;
+  --c3-soft: rgba(255, 123, 97, 0.14);
+  --on-c1: #2a0d07;
+  --ink: #eef6f1;
+  --night: #07170f;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --wa-ink: #8ff0b6;
+  --danger: #ff9d92;
+  --warn: #f1d49b;
+
+  --grad: #ff7b61;
+  --grad-warm: #f1d49b;
+  --grad-text: #ff7b61;
+  --grad-aurora: #123128;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --glow: none;
+  --lift: 0 2px 6px rgba(0, 0, 0, 0.3);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 3px;
+  --r-sm: 6px;
+  --r: 8px;
+  --r-lg: 12px;
+  --r-pill: 999px;
+
+  --container: 1180px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: ease;
+  --ease-out: ease;
+  --dur: 0.3s;
+  --dur-fast: 0.15s;
+
+  color-scheme: dark;
+}
